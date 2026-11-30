@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FHIR R4: a corrected lab result | Esus Health examples</title>
+  <style>
+    :root { color-scheme: light dark; --surface: #f6f7f2; --text: #19251f; --panel: #fff; --line: #829685; }
+    @media (prefers-color-scheme: dark) {
+      :root { --surface: #18211d; --text: #edf4eb; --panel: #222e28; --line: #7b9681; }
+    }
+    body { color: var(--text); background: var(--surface); max-width: 55rem; margin: auto; padding: 2rem 1rem; font: 1rem/1.6 system-ui, sans-serif; }
+    h1 { font-size: clamp(2rem, 6vw, 3rem); line-height: 1.12; margin-block: .35rem; }
+    .eyebrow { letter-spacing: .125em; text-transform: uppercase; font-size: .85rem; font-weight: 700; }
+    .panel { margin-block: 1.25rem; padding: 1rem; border: 1px solid var(--line); border-radius: .75rem; background: var(--panel); }
+    select { font: inherit; color: inherit; background: var(--panel); max-width: 100%; padding: .25rem; }
+    pre { max-height: 32rem; overflow: auto; padding: 1rem; border: 1px solid var(--line); border-radius: .75rem; background: var(--panel); }
+    a { color: inherit; }
+  </style>
+  <script defer src="fixtures.js"></script>
+  <script defer src="demo.js"></script>
+</head>
+<body>
+  <header>
+    <p class="eyebrow">Esus Health examples · FHIR R4</p>
+    <h1>What happens when a lab result is corrected?</h1>
+    <p>Resolve the same fictional report against the current observation, or pin the report to the original version.</p>
+  </header>
+  <main>
+    <p><strong>Local simulation.</strong> All records and measurements are synthetic. No patient data, network, Esus account or API key is used.</p>
+    <section class="panel" aria-label="Reference mode">
+      <label for="reference">Report result reference</label>
+      <select id="reference">
+        <option value="logical">Logical reference: resolve the current version</option>
+        <option value="pinned">Version-specific reference: pin to version 1</option>
+      </select>
+      <p id="summary" aria-live="polite"></p>
+    </section>
+    <h2>FHIR JSON</h2>
+    <p>This JSON viewer groups individual resources and the simulated history Bundle. The outer JSON object is not itself a FHIR resource.</p>
+    <pre tabindex="0"><code id="resources"></code></pre>
+    <noscript>Enable JavaScript to switch between the two references.</noscript>
+  </main>
+  <footer><a href="https://hl7.org/fhir/R4/references.html">FHIR R4 references</a> · <a href="https://esus.health/en/docs/developer-kit/overview/">Esus Developer Kit</a></footer>
+</body>
+</html>
