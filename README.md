@@ -29,7 +29,7 @@ authorization and missing history.
 ## Verify
 
 ```sh
-bun test ./test.cjs
+bash scripts/quality-gate.sh
 ```
 
 The tests run the scripts loaded by `index.html` against a minimal DOM stub and

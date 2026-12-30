@@ -19,7 +19,7 @@ Public, offline FHIR R4 examples. Everything here is visible to anyone, and merg
 ## Verify
 
 ```sh
-bun test ./test.cjs
+bash scripts/quality-gate.sh
 ```
 
 Then open `index.html` and switch between both reference modes.
