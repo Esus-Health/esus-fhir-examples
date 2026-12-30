@@ -19,7 +19,7 @@ Public, offline FHIR R4 examples. Everything here is visible to anyone, and merg
 ## Verify
 
 ```sh
-node --test test.cjs
+bun test ./test.cjs
 ```
 
 Then open `index.html` and switch between both reference modes.

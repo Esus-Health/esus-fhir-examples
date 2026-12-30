@@ -29,7 +29,7 @@ authorization and missing history.
 ## Verify
 
 ```sh
-node --test test.cjs
+bun test ./test.cjs
 ```
 
 The tests run the scripts loaded by `index.html` against a minimal DOM stub and

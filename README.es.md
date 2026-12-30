@@ -30,7 +30,7 @@ historial no está disponible.
 ## Verificación
 
 ```sh
-node --test test.cjs
+bun test ./test.cjs
 ```
 
 La prueba ejecuta los scripts que carga `index.html` con un DOM mínimo
