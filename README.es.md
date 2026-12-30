@@ -30,7 +30,7 @@ historial no está disponible.
 ## Verificación
 
 ```sh
-bun test ./test.cjs
+bash scripts/quality-gate.sh
 ```
 
 La prueba ejecuta los scripts que carga `index.html` con un DOM mínimo
